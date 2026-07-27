@@ -97,7 +97,7 @@ const quizData: any = {
       { clue: "Buah asam manis berwarna oranye kaya vitamin C", displayImage: "https://cdn.jsdelivr.net/gh/twitter/twemoji@latest/assets/72x72/1f34a.png", placeholders: ["J", "", "R", "U", "K"], answer: "jeruk" },
       { clue: "Buah kecil berkelompok berwarna ungu atau hijau", displayImage: "https://cdn.jsdelivr.net/gh/twitter/twemoji@latest/assets/72x72/1f347.png", placeholders: ["A", "N", "", "G", "U", "R"], answer: "anggur" },
       { clue: "Buah berdaging mentega yang biasanya dijadikan jus berlemak baik", displayImage: "https://cdn.jsdelivr.net/gh/twitter/twemoji@latest/assets/72x72/1f951.png", placeholders: ["A", "L", "", "U", "K", "A", "T"], answer: "alpukat" },
-      { clue: "Buah tropis berserat madu berwarna kuning jika matang", displayImage: "https://cdn.jsdelivr.net/gh/twitter/twemoji@latest/assets/72x72/1f9ad.png", placeholders: ["M", "A", "", "G", "G", "A"], answer: "mangga" },
+      { clue: "Buah tropis berserat madu berwarna kuning jika matang", displayImage: "https://cdn.jsdelivr.net/gh/twitter/twemoji@latest/assets/72x72/1f96d.png", placeholders: ["M", "A", "", "G", "G", "A"], answer: "mangga" },
       { clue: "Buah berkulit kasar cokelat dengan mahkota daun tajam", displayImage: "https://cdn.jsdelivr.net/gh/twitter/twemoji@latest/assets/72x72/1f34d.png", placeholders: ["N", "", "N", "A", "S"], answer: "nanas" }
     ]
   },
