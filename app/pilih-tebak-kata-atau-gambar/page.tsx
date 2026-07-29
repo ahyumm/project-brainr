@@ -88,16 +88,7 @@ export default function PilihModePage() {
         </h2>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6 w-full">
-          <Link
-            href="/tebak-buah-atau-hewan?mode=gambar"
-            onClick={playClickSound}
-            className="bg-[#FFE066] hover:bg-[#ffd633] border-4 border-white rounded-3xl p-8 md:p-10 min-h-[260px] flex flex-col items-center justify-center shadow-[0_8px_0_#2B93A5] hover:scale-105 active:scale-95 transition-all text-center group cursor-pointer"
-          >
-            <div className="text-5xl md:text-6xl mb-4 group-hover:scale-110 transition-transform">🦁 🦒</div>
-            <span className="text-2xl md:text-3xl font-black text-[#0B7285] uppercase">
-              TEBAK GAMBAR
-            </span>
-          </Link>
+         
 
           <Link
             href="/tebak-buah-atau-hewan?mode=kata"
@@ -107,6 +98,17 @@ export default function PilihModePage() {
             <div className="text-5xl md:text-6xl mb-4 group-hover:scale-110 transition-transform">🐘 🐵</div>
             <span className="text-2xl md:text-3xl font-black text-white uppercase">
               TEBAK KATA
+            </span>
+          </Link>
+
+           <Link
+            href="/tebak-buah-atau-hewan?mode=gambar"
+            onClick={playClickSound}
+            className="bg-[#FFE066] hover:bg-[#ffd633] border-4 border-white rounded-3xl p-8 md:p-10 min-h-[260px] flex flex-col items-center justify-center shadow-[0_8px_0_#2B93A5] hover:scale-105 active:scale-95 transition-all text-center group cursor-pointer"
+          >
+            <div className="text-5xl md:text-6xl mb-4 group-hover:scale-110 transition-transform">🦁 🦒</div>
+            <span className="text-2xl md:text-3xl font-black text-[#0B7285] uppercase">
+              TEBAK GAMBAR
             </span>
           </Link>
         </div>
