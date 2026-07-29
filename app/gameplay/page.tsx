@@ -89,7 +89,7 @@ const quizData: any = {
       { question: "Yang manakah buah ALPUKAT?", options: ["🥝", "🥑", "🍏"], answer: "🥑" }
     ],
     kata: [
-      { clue: "Buah berduri dan baunya sangat menyengat", displayImage: "https://media.istockphoto.com/id/1441994415/id/vektor/buah-durian.jpg?s=612x612&w=0&k=20&c=YAKXH_q0V6uxlg8MKjz0CWsdvTnmtLQcnvXVJMg8_Lo=", placeholders: ["D", "U", "", "I", "A", "N"], answer: "durian" },
+      { clue: "Buah segar berdaging hijau atau oranye dengan kulit berurat", displayImage: "https://cdn.jsdelivr.net/gh/twitter/twemoji@latest/assets/72x72/1f348.png", placeholders: ["M", "", "L", "O", "N"], answer: "melon" },
       { clue: "Buah kecil berwarna merah, sering ada di atas kue tart", displayImage: "https://cdn.jsdelivr.net/gh/twitter/twemoji@latest/assets/72x72/1f352.png", placeholders: ["C", "", "R", "I"], answer: "ceri" },
       { clue: "Buah berkulit kuning panjang, makanan favorit monyet", displayImage: "https://cdn.jsdelivr.net/gh/twitter/twemoji@latest/assets/72x72/1f34c.png", placeholders: ["P", "I", "", "A", "N", "G"], answer: "pisang" },
       { clue: "Buah berwarna merah dan renyah saat digigit", displayImage: "https://cdn.jsdelivr.net/gh/twitter/twemoji@latest/assets/72x72/1f34e.png", placeholders: ["A", "", "E", "L"], answer: "apel" },
